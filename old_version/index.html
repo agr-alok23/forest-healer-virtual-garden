@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5ed" />
+    <meta
+      name="description"
+      content="Forest Healer is where traditional medicine meets technology in an educational college project."
+    />
+    <title>Forest Healer — Where traditional medicine meets technology</title>
+    <link rel="icon" type="image/svg+xml" href="../public/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Forest Healer home">
+        <span class="brand-mark" aria-hidden="true">🌿</span>
+        <span class="brand-lockup"><span class="brand-name">Forest Healer</span><span class="brand-tagline">Where traditional medicine meets technology</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#garden">The garden</a>
+        <a href="#sustainability">Our impact</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-cta" href="#garden">Explore plants <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A living library of traditional wisdom</div>
+          <h1>Forest <em>Healer.</em></h1>
+          <p class="hero-tagline">Where traditional medicine meets technology</p>
+          <p class="hero-description">
+            Discover the remarkable plants that have cared for communities for generations—and explore their stories in a whole new way.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#garden">Wander the garden <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about">Our story <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note">
+            <div class="avatar-stack" aria-hidden="true"><span>🌿</span><span>🍃</span><span>🌱</span></div>
+            <p><strong>6 plants</strong> to get to know<br /><span>Knowledge that keeps growing</span></p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image" role="img" aria-label="Sunlight falling across lush green leaves"></div>
+          <div class="image-caption"><span class="caption-icon">✳</span><span>From the earth,<br /><strong>with care.</strong></span></div>
+          <div class="floating-note"><span>✦</span> Nature has a story<br />for every season.</div>
+          <div class="hero-index">01 <span>—</span> 06</div>
+        </div>
+        <a class="scroll-cue" href="#garden"><span></span> Scroll to explore</a>
+      </section>
+
+      <section class="garden-section section-pad" id="garden">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> The plant library</div>
+            <h2>Meet your <em>new</em><br class="mobile-break" /> favourite plants.</h2>
+          </div>
+          <p class="section-intro">Every leaf has a legacy. Browse the garden and discover the traditions, uses, and little-known details behind these plants.</p>
+        </div>
+        <div class="garden-toolbar">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="plant-search" type="search" placeholder="Find a plant..." autocomplete="off" aria-label="Search medicinal plants" />
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="toolbar-right">
+            <span class="results-count" id="results-count">6 plants</span>
+            <button class="filter-button" id="favorites-filter" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> Saved <span id="favorite-count">0</span></button>
+          </div>
+        </div>
+        <div class="plant-grid" id="plant-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No plants found. Try another search, or save a plant to see it here.</p>
+        <div class="garden-footnote"><span>✳</span> A small garden of big ideas. More plants coming soon.</div>
+      </section>
+
+      <section class="wisdom-strip" aria-label="Project principle">
+        <span class="strip-symbol" aria-hidden="true">“</span>
+        <p>Tradition gives us roots. <em>Curiosity</em> helps us grow.</p>
+        <span class="strip-credit">THE FOREST HEALER IDEA</span>
+      </section>
+
+      <section class="impact-section section-pad" id="sustainability">
+        <div class="impact-image" role="img" aria-label="A thriving green botanical garden"></div>
+        <div class="impact-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Growing thoughtfully</div>
+          <h2>A healthier planet<br />starts <em>closer to home.</em></h2>
+          <p>Learning about medicinal plants can help us value biodiversity, protect traditional knowledge, and make more mindful choices for the future.</p>
+          <div class="impact-points">
+            <div><span class="point-icon">01</span><p><strong>Protect biodiversity</strong><br />Celebrate the variety of life in our ecosystems.</p></div>
+            <div><span class="point-icon">02</span><p><strong>Learn with respect</strong><br />Honour the communities behind traditional knowledge.</p></div>
+            <div><span class="point-icon">03</span><p><strong>Grow mindfully</strong><br />Choose responsible, sustainable ways to learn and explore.</p></div>
+          </div>
+          <a class="text-link" href="#about">The story behind this project <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="quiz-section section-pad" id="quiz">
+        <div class="quiz-card">
+          <div class="quiz-topline"><span>THE LITTLE GARDEN QUIZ</span><span aria-hidden="true">✳</span></div>
+          <div class="quiz-content" id="quiz-content">
+            <div class="quiz-icon" aria-hidden="true">🌿</div>
+            <p class="eyebrow">A moment to learn</p>
+            <h2>How well do you<br /><em>know your herbs?</em></h2>
+            <p>Three quick questions. A little more plant wisdom to take with you.</p>
+            <button class="button button-light" id="start-quiz" type="button">Let's find out <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="about">
+        <div class="about-label">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A little about us</div>
+          <span class="about-number">VG—2025</span>
+        </div>
+        <div class="about-copy">
+          <h2>Where ancient<br />wisdom meets <em>tomorrow.</em></h2>
+          <p>Forest Healer is a college major project bridging traditional medicinal plant knowledge and modern technology. Think of it as a friendly first step into a much bigger world.</p>
+          <p class="disclaimer"><span aria-hidden="true">✳</span> Made for learning, not for treating. The information here is educational and is not medical advice.</p>
+        </div>
+        <div class="about-decoration" aria-hidden="true">✳</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" aria-label="Forest Healer home"><span class="brand-mark" aria-hidden="true">🌿</span><span class="brand-lockup"><span class="brand-name">Forest Healer</span></span></a>
+      <p>Where traditional medicine meets technology</p>
+      <a class="back-top" href="#home">Back to the top ↑</a>
+      <span class="footer-copyright">© 2025 Forest Healer</span>
+    </footer>
+
+    <dialog class="plant-dialog" id="plant-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close plant details">×</button>
+      <div class="dialog-image" id="dialog-image"></div>
+      <div class="dialog-content">
+        <span class="plant-category" id="dialog-category"></span>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-latin" id="dialog-latin"></p>
+        <p id="dialog-description"></p>
+        <h3>A little plant wisdom</h3>
+        <ul id="dialog-facts"></ul>
+        <p class="dialog-disclaimer">For educational purposes only. This is not medical advice.</p>
+      </div>
+    </dialog>
+
+    <button class="chat-launcher" id="chat-launcher" type="button" aria-label="Open the garden guide chat" aria-expanded="false">
+      <span aria-hidden="true">✳</span><span class="chat-launcher-label">Ask the garden guide</span>
+    </button>
+    <section class="chat-panel" id="chat-panel" aria-label="Garden guide chatbot" hidden>
+      <div class="chat-header">
+        <div class="chat-avatar" aria-hidden="true">🌱</div>
+        <div><strong>Your garden guide</strong><span>Here to help you explore</span></div>
+        <button id="chat-close" type="button" aria-label="Close chat">×</button>
+      </div>
+      <div class="chat-messages" id="chat-messages" aria-live="polite">
+        <div class="chat-bubble bot-bubble">Welcome to Forest Healer! Ask me about a plant, or try “Which plant is known for soothing skin?” 🌿</div>
+      </div>
+      <div class="chat-suggestions">
+        <button type="button" data-prompt="Tell me about Tulsi">Tell me about Tulsi</button>
+        <button type="button" data-prompt="What can I learn about Aloe Vera?">Aloe Vera</button>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <label class="visually-hidden" for="chat-input">Ask the garden guide</label>
+        <input id="chat-input" type="text" placeholder="Ask about a plant..." autocomplete="off" />
+        <button type="submit" aria-label="Send message">↑</button>
+      </form>
+      <p class="chat-note">A learning companion, not medical advice.</p>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3e9" />
+    <title>Forest Healer Admin</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/admin.css" />
+    <script src="/admin.js" defer></script>
+  </head>
+  <body>
+    <header class="admin-header">
+      <a class="admin-brand" href="/" aria-label="Forest Healer home"><span aria-hidden="true">🌿</span><span>Forest Healer <small>Admin console</small></span></a>
+      <a class="public-link" href="/">View public garden ↗</a>
+    </header>
+    <main class="admin-main">
+      <section class="admin-intro">
+        <p class="eyebrow">PROJECT MANAGEMENT</p>
+        <h1>Care for the <em>library.</em></h1>
+        <p>Manage plant records used by the public library and garden guide.</p>
+      </section>
+
+      <section class="login-panel" id="login-panel" aria-labelledby="login-title">
+        <h2 id="login-title">Admin sign in</h2>
+        <p>Sign in with the password configured in your local <code>.env</code> file.</p>
+        <form id="login-form">
+          <label for="admin-password">Admin password</label>
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" maxlength="1024" required />
+          <button class="button button-primary" type="submit">Sign in</button>
+        </form>
+        <p class="admin-message" id="login-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="admin-dashboard" id="admin-dashboard" hidden>
+        <div class="dashboard-heading">
+          <div>
+            <p class="eyebrow">DATABASE CONTENT</p>
+            <h2>Plant records</h2>
+            <p id="plant-count">Loading records…</p>
+          </div>
+          <button class="button button-outline" id="logout-button" type="button">Sign out</button>
+        </div>
+        <p class="admin-message" id="dashboard-message" role="status" aria-live="polite"></p>
+        <div class="admin-layout">
+          <section class="editor-card" aria-labelledby="editor-title">
+            <h3 id="editor-title">Add a plant</h3>
+            <p>All content is stored in the local SQLite database.</p>
+            <form id="plant-form">
+              <label for="plant-name">Common name</label>
+              <input id="plant-name" name="name" maxlength="100" required />
+
+              <label for="plant-scientific">Scientific name</label>
+              <input id="plant-scientific" name="scientific_name" maxlength="180" required />
+
+              <div class="form-row">
+                <div><label for="plant-emoji">Emoji</label><input id="plant-emoji" name="emoji" maxlength="24" value="🌱" required /></div>
+                <div><label for="plant-region">Region</label><input id="plant-region" name="region" maxlength="600" required /></div>
+              </div>
+              <label for="plant-uses">Uses and context</label>
+              <textarea id="plant-uses" name="uses" maxlength="1200" rows="3" required></textarea>
+              <label for="plant-tags">Search tags (comma-separated)</label>
+              <input id="plant-tags" name="tags" maxlength="500" />
+              <label for="plant-culture">Cultural note</label>
+              <textarea id="plant-culture" name="cultural_note" maxlength="1200" rows="3" required></textarea>
+              <label for="plant-ecology">Ecological role</label>
+              <textarea id="plant-ecology" name="ecological_role" maxlength="1200" rows="3" required></textarea>
+              <label for="plant-growing">Growing tip</label>
+              <textarea id="plant-growing" name="growing_tip" maxlength="1200" rows="3" required></textarea>
+              <label for="plant-caution">Caution</label>
+              <textarea id="plant-caution" name="caution" maxlength="1200" rows="3" required></textarea>
+              <label for="plant-source">Source references</label>
+              <textarea id="plant-source" name="source" maxlength="2000" rows="3" required></textarea>
+              <div class="form-actions">
+                <button class="button button-primary" id="save-plant-button" type="submit">Add plant</button>
+                <button class="button button-outline" id="cancel-edit-button" type="button" hidden>Cancel edit</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="record-panel" aria-labelledby="records-title">
+            <h3 id="records-title">Current library</h3>
+            <div class="record-list" id="record-list" aria-live="polite"></div>
+          </section>
+        </div>
+        <p class="admin-safety">Plant information is educational and is not medical advice.</p>
+      </section>
+    </main>
+  </body>
+</html>
