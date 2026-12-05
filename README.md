@@ -19,6 +19,45 @@ Forest Healer is a full-stack educational web application for exploring medicina
 - Sustainability and project-abstract sections
 - Keyboard navigation, visible focus, reduced-motion support, and safe text rendering
 
+## Screenshots
+
+The screenshots below show the application UI and its main features.
+
+<details>
+<summary>Homepage and plant library</summary>
+
+<img src="screenshots/Homepage.png" alt="Forest Healer homepage" width="900">
+<img src="screenshots/plant1.png" alt="Plant library overview" width="900">
+<img src="screenshots/plant2.png" alt="More plants in the library" width="900">
+<img src="screenshots/Plant_search.png" alt="Searching the plant library" width="900">
+<img src="screenshots/PopUp_of_plant.png" alt="Plant detail dialog" width="900">
+<img src="screenshots/plant_ProfileDownload.png" alt="Plant profile and PDF download" width="900">
+
+</details>
+
+<details>
+<summary>Garden guide and quiz</summary>
+
+<img src="screenshots/Chatbot.png" alt="Garden guide chat" width="900">
+<img src="screenshots/Quiz1.png" alt="Quiz question 1" width="900">
+<img src="screenshots/Quiz2.png" alt="Quiz question 2" width="900">
+<img src="screenshots/Quiz3.png" alt="Quiz question 3" width="900">
+<img src="screenshots/Quiz4.png" alt="Quiz question 4" width="900">
+<img src="screenshots/Quiz5.png" alt="Quiz question 5" width="900">
+<img src="screenshots/Quiz_Score.png" alt="Quiz score screen" width="900">
+
+</details>
+
+<details>
+<summary>Mobile view, admin, references, and tests</summary>
+
+<img src="screenshots/MobileView.png" alt="Forest Healer on a mobile viewport" width="450">
+<img src="screenshots/Admin_pannel.png" alt="Admin sign-in page" width="900">
+<img src="screenshots/Reference.png" alt="Plant information references page" width="900">
+<img src="screenshots/Test_cases.png" alt="Automated test results" width="900">
+
+</details>
+
 ## Technology
 
 - Node.js, Express, and vanilla HTML/CSS/JavaScript
