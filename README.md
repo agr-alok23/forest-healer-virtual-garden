@@ -23,40 +23,45 @@ Forest Healer is a full-stack educational web application for exploring medicina
 
 The screenshots below show the application UI and its main features.
 
-<details>
-<summary>Homepage and plant library</summary>
+### Homepage and plant library
 
-<img src="screenshots/Homepage.png" alt="Forest Healer homepage" width="900">
-<img src="screenshots/plant1.png" alt="Plant library overview" width="900">
-<img src="screenshots/plant2.png" alt="More plants in the library" width="900">
-<img src="screenshots/Plant_search.png" alt="Searching the plant library" width="900">
-<img src="screenshots/PopUp_of_plant.png" alt="Plant detail dialog" width="900">
-<img src="screenshots/plant_ProfileDownload.png" alt="Plant profile and PDF download" width="900">
+![Forest Healer homepage](./screenshots/Homepage.png)
 
-</details>
+![Plant library overview](./screenshots/plant1.png)
 
-<details>
-<summary>Garden guide and quiz</summary>
+![More plants in the library](./screenshots/plant2.png)
 
-<img src="screenshots/Chatbot.png" alt="Garden guide chat" width="900">
-<img src="screenshots/Quiz1.png" alt="Quiz question 1" width="900">
-<img src="screenshots/Quiz2.png" alt="Quiz question 2" width="900">
-<img src="screenshots/Quiz3.png" alt="Quiz question 3" width="900">
-<img src="screenshots/Quiz4.png" alt="Quiz question 4" width="900">
-<img src="screenshots/Quiz5.png" alt="Quiz question 5" width="900">
-<img src="screenshots/Quiz_Score.png" alt="Quiz score screen" width="900">
+![Searching the plant library](./screenshots/Plant_search.png)
 
-</details>
+![Plant detail dialog](./screenshots/PopUp_of_plant.png)
 
-<details>
-<summary>Mobile view, admin, references, and tests</summary>
+![Plant profile and PDF download](./screenshots/plant_ProfileDownload.png)
 
-<img src="screenshots/MobileView.png" alt="Forest Healer on a mobile viewport" width="450">
-<img src="screenshots/Admin_pannel.png" alt="Admin sign-in page" width="900">
-<img src="screenshots/Reference.png" alt="Plant information references page" width="900">
-<img src="screenshots/Test_cases.png" alt="Automated test results" width="900">
+### Garden guide and quiz
 
-</details>
+![Garden guide chat](./screenshots/Chatbot.png)
+
+![Quiz question 1](./screenshots/Quiz1.png)
+
+![Quiz question 2](./screenshots/Quiz2.png)
+
+![Quiz question 3](./screenshots/Quiz3.png)
+
+![Quiz question 4](./screenshots/Quiz4.png)
+
+![Quiz question 5](./screenshots/Quiz5.png)
+
+![Quiz score screen](./screenshots/Quiz_Score.png)
+
+### Mobile view, admin, references, and tests
+
+![Forest Healer on a mobile viewport](./screenshots/MobileView.png)
+
+![Admin sign-in page](./screenshots/Admin_pannel.png)
+
+![Plant information references page](./screenshots/Reference.png)
+
+![Automated test results](./screenshots/Test_cases.png)
 
 ## Technology
 
